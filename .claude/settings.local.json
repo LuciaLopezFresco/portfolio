@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /tmp/claude-1000/-home-mesa20-Documentos-arispe-portfolio-LopezLucia/1a4b2b31-1296-4d40-b115-19dec1ec2882/scratchpad)",
+      "Bash(pdfimages -j \"/home/mesa20/Descargas/CV Lucia López Fresco.pdf\" lucia)"
+    ]
+  }
+}
